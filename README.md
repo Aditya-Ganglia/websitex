@@ -1,70 +1,75 @@
-# Getting Started with Create React App
+# Product Experience - React.js Frontend Challenge
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A modern, narrative-driven React.js frontend showcasing **four core products** with immersive animations and interactive UI.  
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## Design Philosophy
 
-### `npm start`
+- Focused on **storytelling over grids**, giving each product its own full-screen section.  
+- **Immersive experience**: floating images, parallax effects, fade-in text, and hover interactions.  
+- **Responsive and polished**: works seamlessly on mobile, tablet, and desktop.  
+- Micro-interactions enhance engagement: buttons glow, images zoom on hover, and animations are smooth but lightweight.  
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+---
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## Features Implemented
 
-### `npm test`
+- Hero section with animated heading and **floating background shapes**  
+- Four product sections with:  
+  - **Floating/parallax product images**  
+  - **Hover zoom** that continues floating after release  
+  - Fade-in text animation on scroll  
+- CTA button on the last product with **glow effect on hover**  
+- Fully responsive layout for all devices  
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+---
+## 🛠 Features
 
-### `npm run build`
+- **Narrative-driven UI:** Each product has its own full-screen section with unique gradients.  
+- **Animations & Micro-interactions:**  
+  - Floating background shapes  
+  - Parallax floating product images  
+  - Zoom on image hover  
+  - Fade-in text on scroll  
+  - Glowing hover effect on last product button  
+- **Responsive design:** Mobile-first with adaptive layouts for all devices.  
+- **Clean React architecture:** Components for Hero and StorySection, JSON-driven product data.  
+- **Built with:** React.js, Tailwind CSS, Framer Motion  
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## Technical Stack & Installed Tools
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+- **React.js** – Frontend framework  
+- **Tailwind CSS** – Utility-first styling  
+- **Framer Motion** – Animations and floating/parallax effects  
+- **JSON** – Products data storage for dynamic rendering  
+- **npm packages installed:**  
+  - `framer-motion` → for smooth animations  
+  - `tailwindcss` → for styling  
+- Clean component-based architecture (`Hero.jsx`, `StorySection.jsx`)  
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+---
 
-### `npm run eject`
+## Project Structure
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+product-experience/      
+├─ node_modules/
+├─ public/
+│   └─ index.html
+├─ src/
+│   ├─ components/
+│   │   ├─ Hero.jsx
+│   │   └─ StorySection.jsx
+│   ├─ data/
+│   │   └─ products.json
+│   ├─ App.js
+│   └─ index.js
+├─ package.json
+├─ tailwind.config.js
+└─ README.md         
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+- `Hero.jsx` → First screen with animated heading and floating background shapes  
+- `StorySection.jsx` → Product sections with floating images, fade-in text, hover effects, and CTA button  
+- `products.json` → Stores product information for rendering dynamically  
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)

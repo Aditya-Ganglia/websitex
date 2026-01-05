@@ -1,0 +1,31 @@
+[
+  {
+    "id": 1,
+    "name": "LUME",
+    "tagline": "Light that understands your mood",
+    "description": "LUME adapts its glow based on your emotions, time of day, and focus level.",
+    "image": "https://picsum.photos/seed/lume/600/600" 
+  },
+  {
+    "id": 2,
+    "name": "AURA BAND",
+    "tagline": "Wear calm. Wear focus.",
+    "description": "AURA Band helps you stay focused and relaxed through gentle haptic feedback.",
+    "image": "https://picsum.photos/seed/aura/600/600"
+    
+  },
+  {
+    "id": 3,
+    "name": "NOVA DESK",
+    "tagline": "Your workspace, evolved",
+    "description": "A modular desk that adapts to your workflow, posture, and creativity.",
+    "image": "https://picsum.photos/seed/nova/600/600"
+  },
+  {
+    "id": 4,
+    "name": "ECHO POD",
+    "tagline": "A space for silence",
+    "description": "ECHO Pod creates a personal sound bubble for deep focus and meditation.",
+    "image": "https://picsum.photos/seed/echo/600/600"
+  }
+]
