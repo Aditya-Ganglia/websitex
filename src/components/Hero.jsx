@@ -1,35 +1,68 @@
-import { useState, useEffect } from "react";
+import { motion } from "framer-motion";
 
 function Hero() {
-  const [visible, setVisible] = useState(false);
-
-  useEffect(() => {
-    setVisible(true);
-  }, []);
-
   return (
-    <section className="relative h-screen flex flex-col items-center justify-center bg-gray-900 text-white px-6 md:px-20 overflow-hidden">
-  {/* Floating shapes */}
-  <div className="absolute w-72 h-72 bg-yellow-400/20 rounded-full top-10 left-10 animate-float-slow"></div>
-  <div className="absolute w-64 h-64 bg-pink-500/20 rounded-full bottom-20 right-16 animate-float-slower"></div>
-  <div className="absolute w-40 h-40 bg-indigo-400/20 rounded-full top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 animate-float-slow"></div>
+    <section 
+    id="home"
+    className="relative h-screen w-full overflow-hidden">
+      {/* Background Video */}
+      <video
+        className="absolute top-0 left-0 w-full h-full object-cover"
+        src={`${process.env.PUBLIC_URL}/videos/hero.mp4`}
+        autoPlay
+        loop
+        muted
+        playsInline
+      />
 
-  {/* Hero content */}
-  <h1
-    className={`text-5xl md:text-6xl font-bold mb-6 text-center transition-all duration-1000 
-      ${visible ? "opacity-100 translate-y-0 animate-float" : "opacity-0 translate-y-6"}`}
-  >
-    Welcome to Website X
-  </h1>
-  <p
-    className={`text-xl md:text-2xl text-center text-white/80 max-w-2xl transition-all duration-1000 delay-300 
-      ${visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"}`}
-  >
-    Products that feel less like technology and more like experiences.
-    Scroll to discover four carefully crafted products designed to
-    elevate how you live, work, and focus.
-  </p>
-</section>
+      {/* Dark Overlay for readability */}
+      <div className="absolute inset-0 bg-gradient-to-b from-black/40 via-black/20 to-black/60" />
+
+      {/* Content */}
+      <div className="relative z-10 h-full flex flex-col items-center justify-center text-center px-6 text-white">
+        <motion.h1
+          initial={{ opacity: 0, y: 40 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 1 }}
+          className="text-4xl md:text-6xl font-semibold tracking-tight leading-tight max-w-4xl"
+        >
+          Intelligence That Moves With You
+        </motion.h1>
+
+        <motion.p
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ delay: 0.4, duration: 1 }}
+          className="mt-6 text-lg md:text-xl text-white/80 max-w-2xl"
+        >
+          Transforming off-the-shelf drones into fully autonomous assets.
+        </motion.p>
+        <button
+  className="
+    mt-8
+    px-8 py-3
+    border border-white
+    text-white
+    font-medium
+    rounded-full
+    transition-all duration-300
+    hover:bg-white
+    hover:text-black
+  "
+>
+  Know More
+</button>
+
+        {/* Scroll Indicator */}
+        <motion.div
+          animate={{ y: [0, 12, 0] }}
+          transition={{ duration: 1.5, repeat: Infinity }}
+          className="absolute bottom-10 text-sm tracking-widest text-white/70"
+        >
+          SCROLL
+        </motion.div>
+      </div>
+    </section>
   );
 }
 
